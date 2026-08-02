@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#030504"/>
+      <stop offset="0.62" stop-color="#0b100c"/>
+      <stop offset="1" stop-color="#15200d"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#222923"/>
+      <stop offset="0.48" stop-color="#080b09"/>
+      <stop offset="1" stop-color="#343e35"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#b8ff58" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#76b900" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0 490 1200 110M0 560 1200 180M0 630 1200 250" stroke="#76b900" stroke-opacity=".12"/>
+  <circle cx="930" cy="280" r="260" fill="url(#glow)" filter="url(#blur)"/>
+  <g transform="translate(670 140) rotate(-7)">
+    <rect x="0" y="0" width="430" height="245" rx="28" fill="url(#metal)" stroke="#71806f" stroke-width="2"/>
+    <rect x="14" y="18" width="402" height="207" rx="21" fill="#080b09" stroke="#76b900" stroke-opacity=".35"/>
+    <g fill="#0e120f" stroke="#5f695f" stroke-width="12">
+      <circle cx="116" cy="121" r="74"/>
+      <circle cx="314" cy="121" r="74"/>
+    </g>
+    <g stroke="#313a32" stroke-width="13">
+      <path d="M116 59v124M54 121h124M72 77l88 88M72 165l88-88"/>
+      <path d="M314 59v124M252 121h124M270 77l88 88M270 165l88-88"/>
+    </g>
+    <rect x="16" y="6" width="398" height="8" rx="4" fill="#b8ff58"/>
+  </g>
+  <g transform="translate(64 66)">
+    <path fill="#76b900" transform="scale(2.35)" d="M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z"/>
+    <text x="70" y="43" fill="#f4f7f2" font-family="Arial, sans-serif" font-size="34" font-weight="800">NVIDIA</text>
+  </g>
+  <text x="64" y="238" fill="#f4f7f2" font-family="Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-4">GEFORCE RTX 50</text>
+  <text x="64" y="315" fill="#b8ff58" font-family="Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-4">BEYOND THE FRAME.</text>
+  <text x="67" y="378" fill="#a6afa7" font-family="Arial, sans-serif" font-size="22">Interactive 3D explorer · verified specifications · independent concept</text>
+  <line x1="64" y1="520" x2="1136" y2="520" stroke="#fff" stroke-opacity=".18"/>
+  <text x="64" y="563" fill="#768078" font-family="monospace" font-size="16">RTX 5060  /  RTX 5070  /  RTX 5080  /  RTX 5090</text>
+  <text x="1136" y="563" text-anchor="end" fill="#768078" font-family="monospace" font-size="16">UNOFFICIAL DESIGN CONCEPT</text>
+</svg>
